@@ -1,0 +1,12 @@
+{
+  "name": "feature-flags",
+  "version": 1,
+  "replicas": 1,
+  "cpu": "500m",
+  "memory": "128Mi",
+  "port": 5000,
+  "healthcheck": "/-/ready",
+  "retries": 1,
+  "timeout": "120s",
+  "deprecated_flag": true
+}

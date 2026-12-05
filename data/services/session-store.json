@@ -1,0 +1,16 @@
+{
+  "name": "session-store",
+  "version": 1,
+  "replicas": 5,
+  "cpu": "1000m",
+  "memory": "256Mi",
+  "port": "3000",
+  "health_check": "/healthz",
+  "env": {
+    "LOG_LEVEL": "info",
+    "REGION": "eu-west-1"
+  },
+  "retry_count": 4,
+  "timeout_s": "5s",
+  "owner_email": "session-team@example.com"
+}

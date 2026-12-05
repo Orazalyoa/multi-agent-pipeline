@@ -1,0 +1,11 @@
+{
+  "name": "search-indexer",
+  "version": 1,
+  "replicas": 1,
+  "cpu": "100m",
+  "mem": "128Mi",
+  "port": 5000,
+  "retries": 1,
+  "timeout_s": 120,
+  "deprecated_flag": true
+}

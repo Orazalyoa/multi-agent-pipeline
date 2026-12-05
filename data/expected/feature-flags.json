@@ -1,0 +1,23 @@
+{
+  "apiVersion": "v2",
+  "metadata": {
+    "name": "feature-flags"
+  },
+  "spec": {
+    "scaling": {
+      "replicas": 1
+    },
+    "resources": {
+      "cpu": "500m",
+      "memory": "128Mi"
+    },
+    "network": {
+      "port": 5000,
+      "health_path": "/-/ready"
+    },
+    "resilience": {
+      "max_retries": 1,
+      "timeout_seconds": 120
+    }
+  }
+}

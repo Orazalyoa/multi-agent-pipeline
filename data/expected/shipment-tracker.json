@@ -1,0 +1,27 @@
+{
+  "apiVersion": "v2",
+  "metadata": {
+    "name": "shipment-tracker"
+  },
+  "spec": {
+    "scaling": {
+      "replicas": 3
+    },
+    "resources": {
+      "cpu": "250m",
+      "memory": "1Gi"
+    },
+    "network": {
+      "port": 8443,
+      "health_path": "/health"
+    },
+    "resilience": {
+      "max_retries": 2,
+      "timeout_seconds": 15
+    },
+    "env": {
+      "LOG_LEVEL": "warn",
+      "REGION": "us-east-1"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "recommendation-engine",
+  "version": 1,
+  "replicas": 11,
+  "cpu": "500m",
+  "mem": "128Mi",
+  "port": "9090",
+  "healthcheck": "/healthz",
+  "retry_count": 2,
+  "timeout": 30
+}

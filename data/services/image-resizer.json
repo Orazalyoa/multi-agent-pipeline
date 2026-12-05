@@ -1,0 +1,16 @@
+{
+  "name": "image-resizer",
+  "version": 1,
+  "replicas": 11,
+  "cpu": "2000m",
+  "memory": "2Gi",
+  "port": "9090",
+  "health_check": "/healthz",
+  "env": {
+    "LOG_LEVEL": "warn",
+    "REGION": "us-east-1"
+  },
+  "retries": 3,
+  "timeout_s": "5s",
+  "owner_email": "image-team@example.com"
+}

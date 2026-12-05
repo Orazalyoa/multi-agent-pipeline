@@ -1,0 +1,24 @@
+{
+  "apiVersion": "v2",
+  "metadata": {
+    "name": "notification-fanout",
+    "owner": "notification-team@example.com"
+  },
+  "spec": {
+    "scaling": {
+      "replicas": 11
+    },
+    "resources": {
+      "cpu": "2000m",
+      "memory": "128Mi"
+    },
+    "network": {
+      "port": 443,
+      "health_path": "/-/ready"
+    },
+    "resilience": {
+      "max_retries": 0,
+      "timeout_seconds": 30
+    }
+  }
+}

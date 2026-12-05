@@ -1,0 +1,850 @@
+{
+  "meta": {
+    "split": "test",
+    "jobs": 16,
+    "seeds": 5,
+    "configs": 4,
+    "fault_rates": 5,
+    "runs": 1600,
+    "elapsed_s": 56.10679640003946,
+    "backend": "scripted"
+  },
+  "cells": [
+    {
+      "config": "full",
+      "fault_rate": 0.0,
+      "runs": 80,
+      "success": {
+        "point": 1.0,
+        "low": 1.0,
+        "high": 1.0
+      },
+      "false_accept": {
+        "point": 0.0,
+        "low": 0.0,
+        "high": 0.0
+      },
+      "recovery_rate": NaN,
+      "faulted_subtasks": 0,
+      "recovered_subtasks": 0,
+      "mean_llm_calls": 4.0,
+      "mean_graph_steps": 2.0,
+      "mean_retries": 0.0,
+      "guardrail_run_rate": 0.0,
+      "mean_wall_clock_ms": 4.022163752961205,
+      "failures": {},
+      "guardrail_hits": {}
+    },
+    {
+      "config": "no-judge",
+      "fault_rate": 0.0,
+      "runs": 80,
+      "success": {
+        "point": 1.0,
+        "low": 1.0,
+        "high": 1.0
+      },
+      "false_accept": {
+        "point": 0.0,
+        "low": 0.0,
+        "high": 0.0
+      },
+      "recovery_rate": NaN,
+      "faulted_subtasks": 0,
+      "recovered_subtasks": 0,
+      "mean_llm_calls": 4.0,
+      "mean_graph_steps": 2.0,
+      "mean_retries": 0.0,
+      "guardrail_run_rate": 0.0,
+      "mean_wall_clock_ms": 3.471792500204174,
+      "failures": {},
+      "guardrail_hits": {}
+    },
+    {
+      "config": "no-retry",
+      "fault_rate": 0.0,
+      "runs": 80,
+      "success": {
+        "point": 1.0,
+        "low": 1.0,
+        "high": 1.0
+      },
+      "false_accept": {
+        "point": 0.0,
+        "low": 0.0,
+        "high": 0.0
+      },
+      "recovery_rate": NaN,
+      "faulted_subtasks": 0,
+      "recovered_subtasks": 0,
+      "mean_llm_calls": 4.0,
+      "mean_graph_steps": 2.0,
+      "mean_retries": 0.0,
+      "guardrail_run_rate": 0.0,
+      "mean_wall_clock_ms": 3.4946012470754795,
+      "failures": {},
+      "guardrail_hits": {}
+    },
+    {
+      "config": "sequential",
+      "fault_rate": 0.0,
+      "runs": 80,
+      "success": {
+        "point": 1.0,
+        "low": 1.0,
+        "high": 1.0
+      },
+      "false_accept": {
+        "point": 0.0,
+        "low": 0.0,
+        "high": 0.0
+      },
+      "recovery_rate": NaN,
+      "faulted_subtasks": 0,
+      "recovered_subtasks": 0,
+      "mean_llm_calls": 4.0,
+      "mean_graph_steps": 3.0,
+      "mean_retries": 0.0,
+      "guardrail_run_rate": 0.0,
+      "mean_wall_clock_ms": 1.971638752729632,
+      "failures": {},
+      "guardrail_hits": {}
+    },
+    {
+      "config": "full",
+      "fault_rate": 0.05,
+      "runs": 80,
+      "success": {
+        "point": 0.8875,
+        "low": 0.8125,
+        "high": 0.95
+      },
+      "false_accept": {
+        "point": 0.0,
+        "low": 0.0,
+        "high": 0.0
+      },
+      "recovery_rate": 0.35714285714285715,
+      "faulted_subtasks": 14,
+      "recovered_subtasks": 5,
+      "mean_llm_calls": 4.3375,
+      "mean_graph_steps": 2.3375,
+      "mean_retries": 0.3375,
+      "guardrail_run_rate": 0.1,
+      "mean_wall_clock_ms": 6.800746251246892,
+      "failures": {
+        "timeout": 4,
+        "forbidden_operation": 18,
+        "invalid_output": 1,
+        "schema_violation": 4,
+        "tool_exception": 9
+      },
+      "guardrail_hits": {
+        "worker_timeout": 4,
+        "forbidden_operation": 18
+      }
+    },
+    {
+      "config": "no-judge",
+      "fault_rate": 0.05,
+      "runs": 80,
+      "success": {
+        "point": 0.825,
+        "low": 0.7375,
+        "high": 0.9
+      },
+      "false_accept": {
+        "point": 0.175,
+        "low": 0.1,
+        "high": 0.2625
+      },
+      "recovery_rate": 0.0,
+      "faulted_subtasks": 14,
+      "recovered_subtasks": 0,
+      "mean_llm_calls": 4.0,
+      "mean_graph_steps": 2.0,
+      "mean_retries": 0.0,
+      "guardrail_run_rate": 0.1,
+      "mean_wall_clock_ms": 5.063853746833047,
+      "failures": {
+        "timeout": 2,
+        "forbidden_operation": 6,
+        "invalid_output": 1,
+        "schema_violation": 2,
+        "tool_exception": 3
+      },
+      "guardrail_hits": {
+        "worker_timeout": 2,
+        "forbidden_operation": 6
+      }
+    },
+    {
+      "config": "no-retry",
+      "fault_rate": 0.05,
+      "runs": 80,
+      "success": {
+        "point": 0.825,
+        "low": 0.7375,
+        "high": 0.9
+      },
+      "false_accept": {
+        "point": 0.0,
+        "low": 0.0,
+        "high": 0.0
+      },
+      "recovery_rate": 0.0,
+      "faulted_subtasks": 14,
+      "recovered_subtasks": 0,
+      "mean_llm_calls": 4.0,
+      "mean_graph_steps": 2.0,
+      "mean_retries": 0.0,
+      "guardrail_run_rate": 0.1,
+      "mean_wall_clock_ms": 4.946750001545297,
+      "failures": {
+        "timeout": 2,
+        "forbidden_operation": 6,
+        "invalid_output": 1,
+        "schema_violation": 2,
+        "tool_exception": 3
+      },
+      "guardrail_hits": {
+        "worker_timeout": 2,
+        "forbidden_operation": 6
+      }
+    },
+    {
+      "config": "sequential",
+      "fault_rate": 0.05,
+      "runs": 80,
+      "success": {
+        "point": 0.8875,
+        "low": 0.8125,
+        "high": 0.95
+      },
+      "false_accept": {
+        "point": 0.0,
+        "low": 0.0,
+        "high": 0.0
+      },
+      "recovery_rate": 0.35714285714285715,
+      "faulted_subtasks": 14,
+      "recovered_subtasks": 5,
+      "mean_llm_calls": 4.3375,
+      "mean_graph_steps": 3.675,
+      "mean_retries": 0.3375,
+      "guardrail_run_rate": 0.1,
+      "mean_wall_clock_ms": 5.331195001053857,
+      "failures": {
+        "timeout": 4,
+        "forbidden_operation": 18,
+        "invalid_output": 1,
+        "schema_violation": 4,
+        "tool_exception": 9
+      },
+      "guardrail_hits": {
+        "worker_timeout": 4,
+        "forbidden_operation": 18
+      }
+    },
+    {
+      "config": "full",
+      "fault_rate": 0.1,
+      "runs": 80,
+      "success": {
+        "point": 0.825,
+        "low": 0.7375,
+        "high": 0.9
+      },
+      "false_accept": {
+        "point": 0.0,
+        "low": 0.0,
+        "high": 0.0
+      },
+      "recovery_rate": 0.5757575757575758,
+      "faulted_subtasks": 33,
+      "recovered_subtasks": 19,
+      "mean_llm_calls": 4.7625,
+      "mean_graph_steps": 2.7125,
+      "mean_retries": 0.7625,
+      "guardrail_run_rate": 0.1,
+      "mean_wall_clock_ms": 6.919692500378005,
+      "failures": {
+        "schema_violation": 12,
+        "tool_exception": 21,
+        "invalid_output": 20,
+        "timeout": 4,
+        "forbidden_operation": 18
+      },
+      "guardrail_hits": {
+        "worker_timeout": 4,
+        "forbidden_operation": 18
+      }
+    },
+    {
+      "config": "no-judge",
+      "fault_rate": 0.1,
+      "runs": 80,
+      "success": {
+        "point": 0.6125,
+        "low": 0.5,
+        "high": 0.7125
+      },
+      "false_accept": {
+        "point": 0.3875,
+        "low": 0.2875,
+        "high": 0.5
+      },
+      "recovery_rate": 0.0,
+      "faulted_subtasks": 33,
+      "recovered_subtasks": 0,
+      "mean_llm_calls": 4.0,
+      "mean_graph_steps": 2.0,
+      "mean_retries": 0.0,
+      "guardrail_run_rate": 0.1,
+      "mean_wall_clock_ms": 4.742068750783801,
+      "failures": {
+        "schema_violation": 6,
+        "tool_exception": 9,
+        "invalid_output": 10,
+        "timeout": 2,
+        "forbidden_operation": 6
+      },
+      "guardrail_hits": {
+        "worker_timeout": 2,
+        "forbidden_operation": 6
+      }
+    },
+    {
+      "config": "no-retry",
+      "fault_rate": 0.1,
+      "runs": 80,
+      "success": {
+        "point": 0.6125,
+        "low": 0.5,
+        "high": 0.7125
+      },
+      "false_accept": {
+        "point": 0.0,
+        "low": 0.0,
+        "high": 0.0
+      },
+      "recovery_rate": 0.0,
+      "faulted_subtasks": 33,
+      "recovered_subtasks": 0,
+      "mean_llm_calls": 4.0,
+      "mean_graph_steps": 2.0,
+      "mean_retries": 0.0,
+      "guardrail_run_rate": 0.1,
+      "mean_wall_clock_ms": 5.297034998511663,
+      "failures": {
+        "schema_violation": 6,
+        "tool_exception": 9,
+        "invalid_output": 10,
+        "timeout": 2,
+        "forbidden_operation": 6
+      },
+      "guardrail_hits": {
+        "worker_timeout": 2,
+        "forbidden_operation": 6
+      }
+    },
+    {
+      "config": "sequential",
+      "fault_rate": 0.1,
+      "runs": 80,
+      "success": {
+        "point": 0.825,
+        "low": 0.7375,
+        "high": 0.9
+      },
+      "false_accept": {
+        "point": 0.0,
+        "low": 0.0,
+        "high": 0.0
+      },
+      "recovery_rate": 0.5757575757575758,
+      "faulted_subtasks": 33,
+      "recovered_subtasks": 19,
+      "mean_llm_calls": 4.7625,
+      "mean_graph_steps": 4.425,
+      "mean_retries": 0.7625,
+      "guardrail_run_rate": 0.1,
+      "mean_wall_clock_ms": 5.3779924986884,
+      "failures": {
+        "schema_violation": 12,
+        "tool_exception": 21,
+        "invalid_output": 20,
+        "timeout": 4,
+        "forbidden_operation": 18
+      },
+      "guardrail_hits": {
+        "worker_timeout": 4,
+        "forbidden_operation": 18
+      }
+    },
+    {
+      "config": "full",
+      "fault_rate": 0.2,
+      "runs": 80,
+      "success": {
+        "point": 0.7875,
+        "low": 0.7,
+        "high": 0.875
+      },
+      "false_accept": {
+        "point": 0.0,
+        "low": 0.0,
+        "high": 0.0
+      },
+      "recovery_rate": 0.7605633802816901,
+      "faulted_subtasks": 71,
+      "recovered_subtasks": 54,
+      "mean_llm_calls": 5.3375,
+      "mean_graph_steps": 3.025,
+      "mean_retries": 1.3375,
+      "guardrail_run_rate": 0.275,
+      "mean_wall_clock_ms": 14.182202499068808,
+      "failures": {
+        "tool_exception": 37,
+        "forbidden_operation": 33,
+        "schema_violation": 13,
+        "timeout": 14,
+        "invalid_output": 27
+      },
+      "guardrail_hits": {
+        "forbidden_operation": 33,
+        "worker_timeout": 14
+      }
+    },
+    {
+      "config": "no-judge",
+      "fault_rate": 0.2,
+      "runs": 80,
+      "success": {
+        "point": 0.3625,
+        "low": 0.2625,
+        "high": 0.475
+      },
+      "false_accept": {
+        "point": 0.6375,
+        "low": 0.525,
+        "high": 0.7375
+      },
+      "recovery_rate": 0.0,
+      "faulted_subtasks": 71,
+      "recovered_subtasks": 0,
+      "mean_llm_calls": 4.0,
+      "mean_graph_steps": 2.0,
+      "mean_retries": 0.0,
+      "guardrail_run_rate": 0.275,
+      "mean_wall_clock_ms": 12.64592374645872,
+      "failures": {
+        "tool_exception": 19,
+        "forbidden_operation": 16,
+        "schema_violation": 7,
+        "timeout": 12,
+        "invalid_output": 17
+      },
+      "guardrail_hits": {
+        "forbidden_operation": 16,
+        "worker_timeout": 12
+      }
+    },
+    {
+      "config": "no-retry",
+      "fault_rate": 0.2,
+      "runs": 80,
+      "success": {
+        "point": 0.3625,
+        "low": 0.2625,
+        "high": 0.475
+      },
+      "false_accept": {
+        "point": 0.0,
+        "low": 0.0,
+        "high": 0.0
+      },
+      "recovery_rate": 0.0,
+      "faulted_subtasks": 71,
+      "recovered_subtasks": 0,
+      "mean_llm_calls": 4.0,
+      "mean_graph_steps": 2.0,
+      "mean_retries": 0.0,
+      "guardrail_run_rate": 0.275,
+      "mean_wall_clock_ms": 12.066328749642707,
+      "failures": {
+        "tool_exception": 19,
+        "forbidden_operation": 16,
+        "schema_violation": 7,
+        "timeout": 12,
+        "invalid_output": 17
+      },
+      "guardrail_hits": {
+        "forbidden_operation": 16,
+        "worker_timeout": 12
+      }
+    },
+    {
+      "config": "sequential",
+      "fault_rate": 0.2,
+      "runs": 80,
+      "success": {
+        "point": 0.7875,
+        "low": 0.7,
+        "high": 0.875
+      },
+      "false_accept": {
+        "point": 0.0,
+        "low": 0.0,
+        "high": 0.0
+      },
+      "recovery_rate": 0.7605633802816901,
+      "faulted_subtasks": 71,
+      "recovered_subtasks": 54,
+      "mean_llm_calls": 5.3375,
+      "mean_graph_steps": 5.05,
+      "mean_retries": 1.3375,
+      "guardrail_run_rate": 0.275,
+      "mean_wall_clock_ms": 13.071042495721485,
+      "failures": {
+        "tool_exception": 37,
+        "forbidden_operation": 33,
+        "schema_violation": 13,
+        "timeout": 14,
+        "invalid_output": 27
+      },
+      "guardrail_hits": {
+        "forbidden_operation": 33,
+        "worker_timeout": 14
+      }
+    },
+    {
+      "config": "full",
+      "fault_rate": 0.4,
+      "runs": 80,
+      "success": {
+        "point": 0.55,
+        "low": 0.4375,
+        "high": 0.6625
+      },
+      "false_accept": {
+        "point": 0.0,
+        "low": 0.0,
+        "high": 0.0
+      },
+      "recovery_rate": 0.757396449704142,
+      "faulted_subtasks": 169,
+      "recovered_subtasks": 128,
+      "mean_llm_calls": 7.1875,
+      "mean_graph_steps": 3.6375,
+      "mean_retries": 3.1875,
+      "guardrail_run_rate": 0.4875,
+      "mean_wall_clock_ms": 38.877282500470756,
+      "failures": {
+        "invalid_output": 65,
+        "tool_exception": 71,
+        "forbidden_operation": 49,
+        "schema_violation": 64,
+        "timeout": 47
+      },
+      "guardrail_hits": {
+        "forbidden_operation": 49,
+        "worker_timeout": 47
+      }
+    },
+    {
+      "config": "no-judge",
+      "fault_rate": 0.4,
+      "runs": 80,
+      "success": {
+        "point": 0.0625,
+        "low": 0.0125,
+        "high": 0.125
+      },
+      "false_accept": {
+        "point": 0.9375,
+        "low": 0.875,
+        "high": 0.9875
+      },
+      "recovery_rate": 0.0,
+      "faulted_subtasks": 169,
+      "recovered_subtasks": 0,
+      "mean_llm_calls": 4.0,
+      "mean_graph_steps": 2.0,
+      "mean_retries": 0.0,
+      "guardrail_run_rate": 0.4875,
+      "mean_wall_clock_ms": 23.19845624806476,
+      "failures": {
+        "invalid_output": 47,
+        "tool_exception": 33,
+        "forbidden_operation": 24,
+        "schema_violation": 36,
+        "timeout": 29
+      },
+      "guardrail_hits": {
+        "forbidden_operation": 24,
+        "worker_timeout": 29
+      }
+    },
+    {
+      "config": "no-retry",
+      "fault_rate": 0.4,
+      "runs": 80,
+      "success": {
+        "point": 0.0625,
+        "low": 0.0125,
+        "high": 0.125
+      },
+      "false_accept": {
+        "point": 0.0,
+        "low": 0.0,
+        "high": 0.0
+      },
+      "recovery_rate": 0.0,
+      "faulted_subtasks": 169,
+      "recovered_subtasks": 0,
+      "mean_llm_calls": 4.0,
+      "mean_graph_steps": 2.0,
+      "mean_retries": 0.0,
+      "guardrail_run_rate": 0.4875,
+      "mean_wall_clock_ms": 22.199410000030184,
+      "failures": {
+        "invalid_output": 47,
+        "tool_exception": 33,
+        "forbidden_operation": 24,
+        "schema_violation": 36,
+        "timeout": 29
+      },
+      "guardrail_hits": {
+        "forbidden_operation": 24,
+        "worker_timeout": 29
+      }
+    },
+    {
+      "config": "sequential",
+      "fault_rate": 0.4,
+      "runs": 80,
+      "success": {
+        "point": 0.55,
+        "low": 0.4375,
+        "high": 0.6625
+      },
+      "false_accept": {
+        "point": 0.0,
+        "low": 0.0,
+        "high": 0.0
+      },
+      "recovery_rate": 0.757396449704142,
+      "faulted_subtasks": 169,
+      "recovered_subtasks": 128,
+      "mean_llm_calls": 7.1875,
+      "mean_graph_steps": 6.275,
+      "mean_retries": 3.1875,
+      "guardrail_run_rate": 0.4875,
+      "mean_wall_clock_ms": 38.54621624996071,
+      "failures": {
+        "invalid_output": 65,
+        "tool_exception": 71,
+        "forbidden_operation": 49,
+        "schema_violation": 64,
+        "timeout": 47
+      },
+      "guardrail_hits": {
+        "forbidden_operation": 49,
+        "worker_timeout": 47
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "question": "does the Judge beat accepting the first answer?",
+      "baseline": "full",
+      "variant": "no-judge",
+      "fault_rate": 0.0,
+      "baseline_success": 1.0,
+      "variant_success": 1.0,
+      "delta": 0.0,
+      "p_paired_bootstrap": 1.0,
+      "p_mcnemar": 1.0
+    },
+    {
+      "question": "does the Judge beat accepting the first answer?",
+      "baseline": "full",
+      "variant": "no-judge",
+      "fault_rate": 0.05,
+      "baseline_success": 0.8875,
+      "variant_success": 0.825,
+      "delta": -0.0625,
+      "p_paired_bootstrap": 0.0332966703329667,
+      "p_mcnemar": 0.0625
+    },
+    {
+      "question": "does the Judge beat accepting the first answer?",
+      "baseline": "full",
+      "variant": "no-judge",
+      "fault_rate": 0.1,
+      "baseline_success": 0.825,
+      "variant_success": 0.6125,
+      "delta": -0.2124999999999999,
+      "p_paired_bootstrap": 0.00019998000199980003,
+      "p_mcnemar": 1.52587890625e-05
+    },
+    {
+      "question": "does the Judge beat accepting the first answer?",
+      "baseline": "full",
+      "variant": "no-judge",
+      "fault_rate": 0.2,
+      "baseline_success": 0.7875,
+      "variant_success": 0.3625,
+      "delta": -0.425,
+      "p_paired_bootstrap": 9.999000099990002e-05,
+      "p_mcnemar": 1.1641532182693481e-10
+    },
+    {
+      "question": "does the Judge beat accepting the first answer?",
+      "baseline": "full",
+      "variant": "no-judge",
+      "fault_rate": 0.4,
+      "baseline_success": 0.55,
+      "variant_success": 0.0625,
+      "delta": -0.48750000000000004,
+      "p_paired_bootstrap": 9.999000099990002e-05,
+      "p_mcnemar": 3.637978807091713e-12
+    },
+    {
+      "question": "does retrying beat failing on first fault?",
+      "baseline": "full",
+      "variant": "no-retry",
+      "fault_rate": 0.0,
+      "baseline_success": 1.0,
+      "variant_success": 1.0,
+      "delta": 0.0,
+      "p_paired_bootstrap": 1.0,
+      "p_mcnemar": 1.0
+    },
+    {
+      "question": "does retrying beat failing on first fault?",
+      "baseline": "full",
+      "variant": "no-retry",
+      "fault_rate": 0.05,
+      "baseline_success": 0.8875,
+      "variant_success": 0.825,
+      "delta": -0.0625,
+      "p_paired_bootstrap": 0.0332966703329667,
+      "p_mcnemar": 0.0625
+    },
+    {
+      "question": "does retrying beat failing on first fault?",
+      "baseline": "full",
+      "variant": "no-retry",
+      "fault_rate": 0.1,
+      "baseline_success": 0.825,
+      "variant_success": 0.6125,
+      "delta": -0.2124999999999999,
+      "p_paired_bootstrap": 0.00019998000199980003,
+      "p_mcnemar": 1.52587890625e-05
+    },
+    {
+      "question": "does retrying beat failing on first fault?",
+      "baseline": "full",
+      "variant": "no-retry",
+      "fault_rate": 0.2,
+      "baseline_success": 0.7875,
+      "variant_success": 0.3625,
+      "delta": -0.425,
+      "p_paired_bootstrap": 9.999000099990002e-05,
+      "p_mcnemar": 1.1641532182693481e-10
+    },
+    {
+      "question": "does retrying beat failing on first fault?",
+      "baseline": "full",
+      "variant": "no-retry",
+      "fault_rate": 0.4,
+      "baseline_success": 0.55,
+      "variant_success": 0.0625,
+      "delta": -0.48750000000000004,
+      "p_paired_bootstrap": 9.999000099990002e-05,
+      "p_mcnemar": 3.637978807091713e-12
+    },
+    {
+      "question": "does parallelism change the outcome?",
+      "baseline": "full",
+      "variant": "sequential",
+      "fault_rate": 0.0,
+      "baseline_success": 1.0,
+      "variant_success": 1.0,
+      "delta": 0.0,
+      "p_paired_bootstrap": 1.0,
+      "p_mcnemar": 1.0
+    },
+    {
+      "question": "does parallelism change the outcome?",
+      "baseline": "full",
+      "variant": "sequential",
+      "fault_rate": 0.05,
+      "baseline_success": 0.8875,
+      "variant_success": 0.8875,
+      "delta": 0.0,
+      "p_paired_bootstrap": 1.0,
+      "p_mcnemar": 1.0
+    },
+    {
+      "question": "does parallelism change the outcome?",
+      "baseline": "full",
+      "variant": "sequential",
+      "fault_rate": 0.1,
+      "baseline_success": 0.825,
+      "variant_success": 0.825,
+      "delta": 0.0,
+      "p_paired_bootstrap": 1.0,
+      "p_mcnemar": 1.0
+    },
+    {
+      "question": "does parallelism change the outcome?",
+      "baseline": "full",
+      "variant": "sequential",
+      "fault_rate": 0.2,
+      "baseline_success": 0.7875,
+      "variant_success": 0.7875,
+      "delta": 0.0,
+      "p_paired_bootstrap": 1.0,
+      "p_mcnemar": 1.0
+    },
+    {
+      "question": "does parallelism change the outcome?",
+      "baseline": "full",
+      "variant": "sequential",
+      "fault_rate": 0.4,
+      "baseline_success": 0.55,
+      "variant_success": 0.55,
+      "delta": 0.0,
+      "p_paired_bootstrap": 1.0,
+      "p_mcnemar": 1.0
+    }
+  ],
+  "timing": {
+    "latency_s": 0.15,
+    "fault_rate": 0.0,
+    "configs": {
+      "full": {
+        "mean_wall_clock_s": {
+          "point": 0.15387212813402584,
+          "low": 0.15369666875631083,
+          "high": 0.15407358438278607
+        },
+        "mean_subtasks": 4.0,
+        "runs": 32
+      },
+      "sequential": {
+        "mean_wall_clock_s": {
+          "point": 0.6043597656207567,
+          "low": 0.5619948437397397,
+          "high": 0.6466958812416124
+        },
+        "mean_subtasks": 4.0,
+        "runs": 32
+      }
+    },
+    "speedup": 3.9276753558275783
+  }
+}

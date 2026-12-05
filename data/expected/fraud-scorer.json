@@ -1,0 +1,28 @@
+{
+  "apiVersion": "v2",
+  "metadata": {
+    "name": "fraud-scorer",
+    "owner": "fraud-team@example.com"
+  },
+  "spec": {
+    "scaling": {
+      "replicas": 3
+    },
+    "resources": {
+      "cpu": "100m",
+      "memory": "1Gi"
+    },
+    "network": {
+      "port": 3000,
+      "health_path": "/healthz"
+    },
+    "resilience": {
+      "max_retries": 0,
+      "timeout_seconds": 60
+    },
+    "env": {
+      "LOG_LEVEL": "warn",
+      "REGION": "us-east-1"
+    }
+  }
+}

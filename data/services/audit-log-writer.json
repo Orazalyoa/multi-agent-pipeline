@@ -1,0 +1,15 @@
+{
+  "name": "audit-log-writer",
+  "version": 1,
+  "replicas": "8",
+  "cpu": "100m",
+  "mem": "1Gi",
+  "port": 3000,
+  "healthcheck": "/-/ready",
+  "env": {
+    "LOG_LEVEL": "info",
+    "REGION": "eu-west-1"
+  },
+  "retries": 3,
+  "timeout": 15
+}

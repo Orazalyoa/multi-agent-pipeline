@@ -1,0 +1,27 @@
+{
+  "apiVersion": "v2",
+  "metadata": {
+    "name": "pricing-rules",
+    "owner": "pricing-team@example.com"
+  },
+  "spec": {
+    "scaling": {
+      "replicas": 2
+    },
+    "resources": {
+      "cpu": "250m",
+      "memory": "256Mi"
+    },
+    "network": {
+      "port": 8443
+    },
+    "resilience": {
+      "max_retries": 0,
+      "timeout_seconds": 60
+    },
+    "env": {
+      "LOG_LEVEL": "warn",
+      "REGION": "us-east-1"
+    }
+  }
+}

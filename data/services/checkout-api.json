@@ -1,0 +1,15 @@
+{
+  "name": "checkout-api",
+  "version": 1,
+  "replicas": "1",
+  "cpu": "250m",
+  "mem": "256Mi",
+  "port": 80,
+  "env": {
+    "LOG_LEVEL": "debug",
+    "REGION": "us-east-1"
+  },
+  "retry_count": 0,
+  "timeout_s": "10s",
+  "owner_email": "checkout-team@example.com"
+}

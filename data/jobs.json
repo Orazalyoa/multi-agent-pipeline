@@ -1,0 +1,243 @@
+[
+  {
+    "id": "job-00",
+    "split": "dev",
+    "services": [
+      "catalog-importer",
+      "feature-flags",
+      "pricing-rules",
+      "recommendation-engine"
+    ]
+  },
+  {
+    "id": "job-01",
+    "split": "test",
+    "services": [
+      "inventory-sync",
+      "notification-fanout",
+      "review-moderator"
+    ]
+  },
+  {
+    "id": "job-02",
+    "split": "test",
+    "services": [
+      "audit-log-writer",
+      "checkout-api",
+      "fraud-scorer",
+      "invoice-renderer",
+      "shipment-tracker"
+    ]
+  },
+  {
+    "id": "job-03",
+    "split": "dev",
+    "services": [
+      "image-resizer",
+      "payments-ledger",
+      "search-indexer"
+    ]
+  },
+  {
+    "id": "job-04",
+    "split": "test",
+    "services": [
+      "analytics-rollup",
+      "auth-gateway",
+      "cart-service",
+      "session-store",
+      "webhook-dispatcher"
+    ]
+  },
+  {
+    "id": "job-05",
+    "split": "test",
+    "services": [
+      "auth-gateway",
+      "fraud-scorer",
+      "image-resizer",
+      "inventory-sync",
+      "session-store"
+    ]
+  },
+  {
+    "id": "job-06",
+    "split": "dev",
+    "services": [
+      "cart-service",
+      "payments-ledger",
+      "review-moderator",
+      "webhook-dispatcher"
+    ]
+  },
+  {
+    "id": "job-07",
+    "split": "test",
+    "services": [
+      "audit-log-writer",
+      "payments-ledger",
+      "search-indexer",
+      "webhook-dispatcher"
+    ]
+  },
+  {
+    "id": "job-08",
+    "split": "test",
+    "services": [
+      "analytics-rollup",
+      "auth-gateway",
+      "catalog-importer",
+      "inventory-sync",
+      "invoice-renderer"
+    ]
+  },
+  {
+    "id": "job-09",
+    "split": "dev",
+    "services": [
+      "catalog-importer",
+      "checkout-api",
+      "inventory-sync"
+    ]
+  },
+  {
+    "id": "job-10",
+    "split": "test",
+    "services": [
+      "feature-flags",
+      "search-indexer",
+      "shipment-tracker"
+    ]
+  },
+  {
+    "id": "job-11",
+    "split": "test",
+    "services": [
+      "invoice-renderer",
+      "notification-fanout",
+      "search-indexer",
+      "shipment-tracker"
+    ]
+  },
+  {
+    "id": "job-12",
+    "split": "dev",
+    "services": [
+      "auth-gateway",
+      "fraud-scorer",
+      "image-resizer",
+      "notification-fanout",
+      "session-store"
+    ]
+  },
+  {
+    "id": "job-13",
+    "split": "test",
+    "services": [
+      "analytics-rollup",
+      "cart-service",
+      "feature-flags"
+    ]
+  },
+  {
+    "id": "job-14",
+    "split": "test",
+    "services": [
+      "feature-flags",
+      "inventory-sync",
+      "invoice-renderer"
+    ]
+  },
+  {
+    "id": "job-15",
+    "split": "dev",
+    "services": [
+      "auth-gateway",
+      "checkout-api",
+      "inventory-sync",
+      "invoice-renderer",
+      "notification-fanout"
+    ]
+  },
+  {
+    "id": "job-16",
+    "split": "test",
+    "services": [
+      "auth-gateway",
+      "invoice-renderer",
+      "review-moderator",
+      "shipment-tracker"
+    ]
+  },
+  {
+    "id": "job-17",
+    "split": "test",
+    "services": [
+      "analytics-rollup",
+      "catalog-importer",
+      "pricing-rules",
+      "session-store"
+    ]
+  },
+  {
+    "id": "job-18",
+    "split": "dev",
+    "services": [
+      "analytics-rollup",
+      "audit-log-writer",
+      "cart-service",
+      "pricing-rules",
+      "webhook-dispatcher"
+    ]
+  },
+  {
+    "id": "job-19",
+    "split": "test",
+    "services": [
+      "feature-flags",
+      "payments-ledger",
+      "review-moderator",
+      "webhook-dispatcher"
+    ]
+  },
+  {
+    "id": "job-20",
+    "split": "test",
+    "services": [
+      "checkout-api",
+      "fraud-scorer",
+      "inventory-sync",
+      "invoice-renderer",
+      "shipment-tracker"
+    ]
+  },
+  {
+    "id": "job-21",
+    "split": "dev",
+    "services": [
+      "invoice-renderer",
+      "notification-fanout",
+      "pricing-rules",
+      "webhook-dispatcher"
+    ]
+  },
+  {
+    "id": "job-22",
+    "split": "test",
+    "services": [
+      "fraud-scorer",
+      "search-indexer",
+      "session-store"
+    ]
+  },
+  {
+    "id": "job-23",
+    "split": "test",
+    "services": [
+      "catalog-importer",
+      "fraud-scorer",
+      "notification-fanout",
+      "review-moderator"
+    ]
+  }
+]

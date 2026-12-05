@@ -1,0 +1,15 @@
+{
+  "name": "catalog-importer",
+  "version": 1,
+  "replicas": 7,
+  "cpu": "250m",
+  "mem": "2Gi",
+  "port": 8080,
+  "env": {
+    "LOG_LEVEL": "warn",
+    "REGION": "eu-west-1"
+  },
+  "retry_count": 2,
+  "timeout": 15,
+  "owner_email": "catalog-team@example.com"
+}

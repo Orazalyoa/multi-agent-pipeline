@@ -1,0 +1,16 @@
+{
+  "name": "fraud-scorer",
+  "version": 1,
+  "replicas": 3,
+  "cpu": "100m",
+  "memory": "1Gi",
+  "port": 3000,
+  "health_check": "/healthz",
+  "env": {
+    "LOG_LEVEL": "warn",
+    "REGION": "us-east-1"
+  },
+  "retry_count": 0,
+  "timeout_s": "60s",
+  "owner_email": "fraud-team@example.com"
+}

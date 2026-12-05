@@ -1,0 +1,27 @@
+{
+  "apiVersion": "v2",
+  "metadata": {
+    "name": "audit-log-writer"
+  },
+  "spec": {
+    "scaling": {
+      "replicas": 8
+    },
+    "resources": {
+      "cpu": "100m",
+      "memory": "1Gi"
+    },
+    "network": {
+      "port": 3000,
+      "health_path": "/-/ready"
+    },
+    "resilience": {
+      "max_retries": 3,
+      "timeout_seconds": 15
+    },
+    "env": {
+      "LOG_LEVEL": "info",
+      "REGION": "eu-west-1"
+    }
+  }
+}

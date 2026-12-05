@@ -1,0 +1,12 @@
+{
+  "name": "notification-fanout",
+  "version": 1,
+  "replicas": 11,
+  "cpu": "2000m",
+  "mem": "128Mi",
+  "port": 443,
+  "health_check": "/-/ready",
+  "retries": 0,
+  "timeout": 30,
+  "owner_email": "notification-team@example.com"
+}

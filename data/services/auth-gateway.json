@@ -1,0 +1,16 @@
+{
+  "name": "auth-gateway",
+  "version": 1,
+  "replicas": 1,
+  "cpu": "250m",
+  "memory": "256Mi",
+  "port": 80,
+  "health_check": "/-/ready",
+  "env": {
+    "LOG_LEVEL": "debug",
+    "REGION": "eu-west-1"
+  },
+  "retries": 4,
+  "timeout_s": "10s",
+  "deprecated_flag": true
+}

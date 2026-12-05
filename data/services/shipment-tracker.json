@@ -1,0 +1,15 @@
+{
+  "name": "shipment-tracker",
+  "version": 1,
+  "replicas": 3,
+  "cpu": "250m",
+  "memory": "1Gi",
+  "port": "8443",
+  "health_check": "/health",
+  "env": {
+    "LOG_LEVEL": "warn",
+    "REGION": "us-east-1"
+  },
+  "retries": 2,
+  "timeout": 15
+}

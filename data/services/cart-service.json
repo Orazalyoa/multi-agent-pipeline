@@ -1,0 +1,12 @@
+{
+  "name": "cart-service",
+  "version": 1,
+  "replicas": "11",
+  "cpu": "100m",
+  "memory": "1Gi",
+  "port": "5000",
+  "health_check": "/health",
+  "retries": 3,
+  "timeout_s": 120,
+  "owner_email": "cart-team@example.com"
+}

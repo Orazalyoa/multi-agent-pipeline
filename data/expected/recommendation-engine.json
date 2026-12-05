@@ -1,0 +1,23 @@
+{
+  "apiVersion": "v2",
+  "metadata": {
+    "name": "recommendation-engine"
+  },
+  "spec": {
+    "scaling": {
+      "replicas": 11
+    },
+    "resources": {
+      "cpu": "500m",
+      "memory": "128Mi"
+    },
+    "network": {
+      "port": 9090,
+      "health_path": "/healthz"
+    },
+    "resilience": {
+      "max_retries": 2,
+      "timeout_seconds": 30
+    }
+  }
+}

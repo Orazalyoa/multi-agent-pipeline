@@ -1,0 +1,16 @@
+{
+  "name": "analytics-rollup",
+  "version": 1,
+  "replicas": 9,
+  "cpu": "2000m",
+  "memory": "256Mi",
+  "port": 3000,
+  "health_check": "/-/ready",
+  "env": {
+    "LOG_LEVEL": "debug",
+    "REGION": "eu-west-1"
+  },
+  "retries": 2,
+  "timeout_s": 15,
+  "owner_email": "analytics-team@example.com"
+}

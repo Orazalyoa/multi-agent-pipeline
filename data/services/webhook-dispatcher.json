@@ -1,0 +1,11 @@
+{
+  "name": "webhook-dispatcher",
+  "version": 1,
+  "replicas": 9,
+  "cpu": "500m",
+  "memory": "2Gi",
+  "port": 9090,
+  "health_check": "/health",
+  "retries": 5,
+  "timeout_s": "120s"
+}

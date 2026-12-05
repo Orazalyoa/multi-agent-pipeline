@@ -1,0 +1,17 @@
+{
+  "name": "review-moderator",
+  "version": 1,
+  "replicas": "4",
+  "cpu": "500m",
+  "mem": "128Mi",
+  "port": 5000,
+  "health_check": "/healthz",
+  "env": {
+    "LOG_LEVEL": "warn",
+    "REGION": "eu-west-1"
+  },
+  "retries": 3,
+  "timeout": 30,
+  "owner_email": "review-team@example.com",
+  "deprecated_flag": true
+}

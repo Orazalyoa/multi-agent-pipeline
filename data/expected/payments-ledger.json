@@ -1,0 +1,23 @@
+{
+  "apiVersion": "v2",
+  "metadata": {
+    "name": "payments-ledger"
+  },
+  "spec": {
+    "scaling": {
+      "replicas": 9
+    },
+    "resources": {
+      "cpu": "1000m",
+      "memory": "128Mi"
+    },
+    "network": {
+      "port": 8443,
+      "health_path": "/-/ready"
+    },
+    "resilience": {
+      "max_retries": 5,
+      "timeout_seconds": 60
+    }
+  }
+}

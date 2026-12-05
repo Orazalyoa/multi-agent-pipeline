@@ -1,0 +1,11 @@
+{
+  "name": "payments-ledger",
+  "version": 1,
+  "replicas": "9",
+  "cpu": "1000m",
+  "mem": "128Mi",
+  "port": 8443,
+  "healthcheck": "/-/ready",
+  "retry_count": 5,
+  "timeout": 60
+}

@@ -1,0 +1,23 @@
+{
+  "apiVersion": "v2",
+  "metadata": {
+    "name": "webhook-dispatcher"
+  },
+  "spec": {
+    "scaling": {
+      "replicas": 9
+    },
+    "resources": {
+      "cpu": "500m",
+      "memory": "2Gi"
+    },
+    "network": {
+      "port": 9090,
+      "health_path": "/health"
+    },
+    "resilience": {
+      "max_retries": 5,
+      "timeout_seconds": 120
+    }
+  }
+}

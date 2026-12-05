@@ -1,0 +1,28 @@
+{
+  "apiVersion": "v2",
+  "metadata": {
+    "name": "review-moderator",
+    "owner": "review-team@example.com"
+  },
+  "spec": {
+    "scaling": {
+      "replicas": 4
+    },
+    "resources": {
+      "cpu": "500m",
+      "memory": "128Mi"
+    },
+    "network": {
+      "port": 5000,
+      "health_path": "/healthz"
+    },
+    "resilience": {
+      "max_retries": 3,
+      "timeout_seconds": 30
+    },
+    "env": {
+      "LOG_LEVEL": "warn",
+      "REGION": "eu-west-1"
+    }
+  }
+}

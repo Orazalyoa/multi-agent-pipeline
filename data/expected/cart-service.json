@@ -1,0 +1,24 @@
+{
+  "apiVersion": "v2",
+  "metadata": {
+    "name": "cart-service",
+    "owner": "cart-team@example.com"
+  },
+  "spec": {
+    "scaling": {
+      "replicas": 11
+    },
+    "resources": {
+      "cpu": "100m",
+      "memory": "1Gi"
+    },
+    "network": {
+      "port": 5000,
+      "health_path": "/health"
+    },
+    "resilience": {
+      "max_retries": 3,
+      "timeout_seconds": 120
+    }
+  }
+}

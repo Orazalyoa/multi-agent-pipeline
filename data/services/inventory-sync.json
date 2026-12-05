@@ -1,0 +1,17 @@
+{
+  "name": "inventory-sync",
+  "version": 1,
+  "replicas": 3,
+  "cpu": "250m",
+  "memory": "256Mi",
+  "port": 5000,
+  "health_check": "/healthz",
+  "env": {
+    "LOG_LEVEL": "warn",
+    "REGION": "us-east-1"
+  },
+  "retry_count": 5,
+  "timeout_s": 120,
+  "owner_email": "inventory-team@example.com",
+  "deprecated_flag": false
+}

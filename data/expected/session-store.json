@@ -1,0 +1,28 @@
+{
+  "apiVersion": "v2",
+  "metadata": {
+    "name": "session-store",
+    "owner": "session-team@example.com"
+  },
+  "spec": {
+    "scaling": {
+      "replicas": 5
+    },
+    "resources": {
+      "cpu": "1000m",
+      "memory": "256Mi"
+    },
+    "network": {
+      "port": 3000,
+      "health_path": "/healthz"
+    },
+    "resilience": {
+      "max_retries": 4,
+      "timeout_seconds": 5
+    },
+    "env": {
+      "LOG_LEVEL": "info",
+      "REGION": "eu-west-1"
+    }
+  }
+}

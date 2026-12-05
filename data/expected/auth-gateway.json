@@ -1,0 +1,27 @@
+{
+  "apiVersion": "v2",
+  "metadata": {
+    "name": "auth-gateway"
+  },
+  "spec": {
+    "scaling": {
+      "replicas": 1
+    },
+    "resources": {
+      "cpu": "250m",
+      "memory": "256Mi"
+    },
+    "network": {
+      "port": 80,
+      "health_path": "/-/ready"
+    },
+    "resilience": {
+      "max_retries": 4,
+      "timeout_seconds": 10
+    },
+    "env": {
+      "LOG_LEVEL": "debug",
+      "REGION": "eu-west-1"
+    }
+  }
+}

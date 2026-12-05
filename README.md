@@ -121,8 +121,13 @@ agentpipe bench                             # the whole grid into results/
 
 **No API key, no model download, no GPU, no network.** The default backend is a recorded-answer
 fixture (see [below](#the-scripted-backend-and-what-it-does-not-prove)), so the 1600-run
-benchmark finishes in **56 s** on a cold CI runner and gives bit-identical numbers on every
-machine. A real model is one flag away behind the `[llm]` extra.
+benchmark finishes in under a minute — **54 s** on a GitHub Actions runner, 56 s on the
+laptop these tables were generated on. A real model is one flag away behind the `[llm]` extra.
+
+The determinism is not an aspiration. The same quality gate returns **0.825 [0.738, 0.900] at
+p=0.1 and 0.787 [0.700, 0.875] at p=0.2** on a Windows host, inside the Linux container, and on
+a GitHub Actions runner, and the CI benchmark reproduces every success rate in the tables below
+to three decimals. Only the wall-clock column moves.
 
 With Docker:
 
@@ -260,7 +265,7 @@ below.
 ## Results
 
 Measured on the **test** split: 16 jobs × 5 seeds × 5 fault rates × 4 configurations =
-**1600 runs in 56 s**. Reproduce with `make bench`; full output in
+**1600 runs in 56 s** (54 s in CI). Reproduce with `make bench`; full output in
 [`results/benchmark.md`](results/benchmark.md).
 
 ### Task success rate — the configs produced equal `data/expected/`
